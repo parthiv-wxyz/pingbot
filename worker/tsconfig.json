@@ -1,0 +1,5 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": { "module": "ESNext", "moduleResolution": "Bundler", "types": ["@cloudflare/workers-types", "vitest/globals"] },
+  "include": ["src", "tests"]
+}

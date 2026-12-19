@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS monitor_usage (
+  usage_day TEXT PRIMARY KEY,
+  checks INTEGER NOT NULL DEFAULT 0
+);
