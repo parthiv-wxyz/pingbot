@@ -1,6 +1,7 @@
 name = "pingbot"
 main = "worker/src/index.ts"
 compatibility_date = "2026-12-19"
+workers_dev = true
 
 [vars]
 FRONTEND_ORIGIN = "http://localhost:5173"
