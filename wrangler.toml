@@ -13,6 +13,6 @@ crons = ["* * * * *"]
 
 [[d1_databases]]
 binding = "DB"
-database_name = ""
-database_id = ""
+database_name = "pingbot-db"
+database_id = "24b26d1d-0abd-4752-b643-06976b2e535d"
 migrations_dir = "migrations"
